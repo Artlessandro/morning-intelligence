@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "top_stories": [
     {
-      "title": "Goodbye, World: The End of Programmers",
-      "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
       "source": "Hacker News"
     },
     {
-      "title": "It's never been more exhausting to buy stuff",
-      "url": "https://www.theatlantic.com/technology/2026/08/online-shopping-inescapable/688254/",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
       "source": "Hacker News"
     },
     {
-      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "title": "Taiwan votes to end 'nuclear-free homeland' policy, reopen door to nuclear power",
+      "url": "https://www.seattletimes.com/business/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use/",
       "source": "Hacker News"
     },
     {
-      "title": "FastLanes: Next-gen File Format [pdf]",
-      "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
+      "title": "Netflix subscribers set to pay towards licence fee to save BBC",
+      "url": "https://www.telegraph.co.uk/news/2026/11/29/netflix-amazon-disney-viewers-pay-towards-bbc-licence-fee/",
       "source": "Hacker News"
     },
     {
-      "title": "Women report bleeding and miscarriages after teargas by French police",
-      "url": "https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas",
+      "title": "Users in UK to pay £180 licensing fee to use streaming services",
+      "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68",
       "source": "Hacker News"
     }
   ]
