@@ -1,29 +1,29 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "top_stories": [
     {
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
       "source": "Hacker News"
     },
     {
-      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "title": "AWS Launches Quick Docs, Sheets and Slides",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
       "source": "Hacker News"
     },
     {
-      "title": "Taiwan votes to end 'nuclear-free homeland' policy, reopen door to nuclear power",
-      "url": "https://www.seattletimes.com/business/taiwan-votes-to-end-nuclear-free-homeland-policy-and-reopen-door-to-nuclear-power-use/",
+      "title": "British government plans to require TV licence to watch Netflix, Disney+",
+      "url": "https://petition.parliament.uk/petitions/769762",
       "source": "Hacker News"
     },
     {
-      "title": "Netflix subscribers set to pay towards licence fee to save BBC",
-      "url": "https://www.telegraph.co.uk/news/2026/11/29/netflix-amazon-disney-viewers-pay-towards-bbc-licence-fee/",
+      "title": "Thief in Canada forgets smart glasses can record him, films own theft",
+      "url": "https://www.indiatoday.in/trending-news/story/thief-in-canada-steals-smart-glasses-forgets-they-can-record-him-police-release-video-3049484-2026-11-29",
       "source": "Hacker News"
     },
     {
-      "title": "Users in UK to pay £180 licensing fee to use streaming services",
-      "url": "https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68",
+      "title": "The Fed Has Exposed a $3T Risk in AI Stocks",
+      "url": "https://www.forbes.com/sites/jimosman/2026/11/29/the-fed-has-exposed-a-3-trillion-risk-in-ai-stocks/",
       "source": "Hacker News"
     }
   ]
