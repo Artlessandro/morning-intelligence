@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "top_stories": [
     {
-      "title": "Michael Caine Has Died",
-      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
       "source": "Hacker News"
     },
     {
-      "title": "Amazon releases its first open-weight model, Ergo",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "title": "Why does Windows Explorer show a message about a software conflict with Roblox?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/",
       "source": "Hacker News"
     },
     {
-      "title": "Introducing Amazon Ergo, a frontier open weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": "The Troll Toll",
+      "url": "https://ajaychavda.com/blog/the-troll-toll",
       "source": "Hacker News"
     },
     {
-      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "title": "Bankrupt Character.AI is poised to sell user data for $10M",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "source": "Hacker News"
     },
     {
-      "title": "Amazon Ergo",
-      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "title": "Nearly half of US states failing at child labor protections, report finds",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
       "source": "Hacker News"
     }
   ]
