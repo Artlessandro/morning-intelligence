@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "top_stories": [
     {
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News"
     },
     {
-      "title": "Why does Windows Explorer show a message about a software conflict with Roblox?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hacker News"
     },
     {
-      "title": "The Troll Toll",
-      "url": "https://ajaychavda.com/blog/the-troll-toll",
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
       "source": "Hacker News"
     },
     {
-      "title": "Bankrupt Character.AI is poised to sell user data for $10M",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "title": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
       "source": "Hacker News"
     },
     {
-      "title": "Nearly half of US states failing at child labor protections, report finds",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
+      "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
+      "url": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046",
       "source": "Hacker News"
     }
   ]
