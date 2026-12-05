@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "top_stories": [
     {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression",
+      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
       "source": "Hacker News"
     },
     {
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Why Bother?",
+      "url": "https://ninchiai.substack.com/p/why-bother",
       "source": "Hacker News"
     },
     {
-      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-      "url": "https://ctlogs.dev/",
+      "title": "Nvidia finds 'material weaknesses' in controls over financial reporting",
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
       "source": "Hacker News"
     },
     {
-      "title": "The post-quantum right answers for December 2026",
-      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "title": "Pipedream confirms compromised API keys and is temporarily unavailable",
+      "url": "https://pipedream.com/",
       "source": "Hacker News"
     },
     {
-      "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
-      "url": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046",
+      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
+      "url": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
       "source": "Hacker News"
     }
   ]
