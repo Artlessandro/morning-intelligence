@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "top_stories": [
     {
-      "title": "A 32k-vocab tokenizer that matches GPT-4’s 100k compression",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "source": "Hacker News"
+    },
+    {
+      "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
       "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Why Bother?",
-      "url": "https://ninchiai.substack.com/p/why-bother",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Nvidia finds 'material weaknesses' in controls over financial reporting",
-      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Pipedream confirms compromised API keys and is temporarily unavailable",
-      "url": "https://pipedream.com/",
-      "source": "Hacker News"
-    },
-    {
-      "title": "5-Yr-Old Can't Sleep as Microsoft's AI Data Center Runs 24/7: Microsoft Lawsuit",
-      "url": "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039",
       "source": "Hacker News"
     }
   ]
