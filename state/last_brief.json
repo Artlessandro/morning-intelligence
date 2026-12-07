@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top_stories": [
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "source": "Hacker News"
     },
     {
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
+      "title": "Passkeys are not quantum-safe",
+      "url": "https://www.corbado.com/blog/are-passkeys-quantum-safe",
       "source": "Hacker News"
     },
     {
-      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "title": "The Economist ditching ideology for reality",
+      "url": "https://www.theguardian.com/business/2026/oct/16/isabella-weber-anti-fascist-economics",
       "source": "Hacker News"
     },
     {
-      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-      "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+      "title": "UK Culture Secretary to announce toughest social media ban",
+      "url": "https://www.telegraph.co.uk/news/2026/12/06/instagram-tiktok-snapchat-facebook-x-children/",
       "source": "Hacker News"
     },
     {
-      "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
-      "url": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
+      "title": "Amazon Ergo 1.1T MoE at 26.09 tok/s on 1x 96GB RTX PRO 6000 Blackwell",
+      "url": "https://github.com/tedin7/ergo-compact-lab",
       "source": "Hacker News"
     }
   ]
