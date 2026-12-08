@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "top_stories": [
     {
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "Hacker News"
     },
     {
-      "title": "Passkeys are not quantum-safe",
-      "url": "https://www.corbado.com/blog/are-passkeys-quantum-safe",
+      "title": "Print albums directly from your Mac",
+      "url": "https://get-marie.com/",
       "source": "Hacker News"
     },
     {
-      "title": "The Economist ditching ideology for reality",
-      "url": "https://www.theguardian.com/business/2026/oct/16/isabella-weber-anti-fascist-economics",
+      "title": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
       "source": "Hacker News"
     },
     {
-      "title": "UK Culture Secretary to announce toughest social media ban",
-      "url": "https://www.telegraph.co.uk/news/2026/12/06/instagram-tiktok-snapchat-facebook-x-children/",
+      "title": "Amazon, Microsoft ordered to comply with EU's Big Tech gatekeeper rules",
+      "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/",
       "source": "Hacker News"
     },
     {
-      "title": "Amazon Ergo 1.1T MoE at 26.09 tok/s on 1x 96GB RTX PRO 6000 Blackwell",
-      "url": "https://github.com/tedin7/ergo-compact-lab",
+      "title": "Germany elects first far-right state premier since second world war",
+      "url": "https://giftarticle.ft.com/giftarticle/actions/redeem/e16a9304-5e7d-47fb-8821-274da21753ae",
       "source": "Hacker News"
     }
   ]
