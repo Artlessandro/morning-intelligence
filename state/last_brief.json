@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "top_stories": [
     {
-      "title": "Local LLM Development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
       "source": "Hacker News"
     },
     {
-      "title": "Print albums directly from your Mac",
-      "url": "https://get-marie.com/",
+      "title": "Encore raise €6M as alternative to Terraform",
+      "url": "https://encore.dev/blog/introducing-cloud-sdk",
       "source": "Hacker News"
     },
     {
-      "title": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+      "title": "Mental Models for Building with AI",
+      "url": "https://aiforui.dev/mental-models",
       "source": "Hacker News"
     },
     {
-      "title": "Amazon, Microsoft ordered to comply with EU's Big Tech gatekeeper rules",
-      "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/",
+      "title": "The Tragedy of Emmanuel Macron",
+      "url": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
       "source": "Hacker News"
     },
     {
-      "title": "Germany elects first far-right state premier since second world war",
-      "url": "https://giftarticle.ft.com/giftarticle/actions/redeem/e16a9304-5e7d-47fb-8821-274da21753ae",
+      "title": "How to Ruin Your Best Team",
+      "url": "https://jamesjboyer.substack.com/p/a-step-by-step-guide-to-ruining-your-best-team",
       "source": "Hacker News"
     }
   ]
