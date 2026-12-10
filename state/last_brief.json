@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "top_stories": [
     {
-      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "title": "Clean Code Is Dead and We Killed It",
+      "url": "https://devz.cl/posts/clean-code-is-dead-and-we-killed-it/",
       "source": "Hacker News"
     },
     {
-      "title": "Encore raise €6M as alternative to Terraform",
-      "url": "https://encore.dev/blog/introducing-cloud-sdk",
+      "title": "'Something doesn't add up': Congress isn't even close to done with Jensen Huang",
+      "url": "https://www.politico.com/news/2026/12/08/something-doesnt-add-up-congress-isnt-even-close-to-done-with-jensen-huang-01200328",
       "source": "Hacker News"
     },
     {
-      "title": "Mental Models for Building with AI",
-      "url": "https://aiforui.dev/mental-models",
+      "title": "Why write engineering blog posts?",
+      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
       "source": "Hacker News"
     },
     {
-      "title": "The Tragedy of Emmanuel Macron",
-      "url": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+      "title": "Portugal investigates claim hacker has put data on 11M people up for sale",
+      "url": "https://www.euronews.com/2026/12/10/portugal-investigates-claim-hacker-has-put-data-on-11-million-people-up-for-sale",
       "source": "Hacker News"
     },
     {
-      "title": "How to Ruin Your Best Team",
-      "url": "https://jamesjboyer.substack.com/p/a-step-by-step-guide-to-ruining-your-best-team",
+      "title": "libexpat and Sorona.xyz are not on the same team",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
       "source": "Hacker News"
     }
   ]
