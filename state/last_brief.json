@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "top_stories": [
     {
-      "title": "Clean Code Is Dead and We Killed It",
-      "url": "https://devz.cl/posts/clean-code-is-dead-and-we-killed-it/",
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
       "source": "Hacker News"
     },
     {
-      "title": "'Something doesn't add up': Congress isn't even close to done with Jensen Huang",
-      "url": "https://www.politico.com/news/2026/12/08/something-doesnt-add-up-congress-isnt-even-close-to-done-with-jensen-huang-01200328",
+      "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
+      "url": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
       "source": "Hacker News"
     },
     {
-      "title": "Why write engineering blog posts?",
-      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "source": "Hacker News"
     },
     {
-      "title": "Portugal investigates claim hacker has put data on 11M people up for sale",
-      "url": "https://www.euronews.com/2026/12/10/portugal-investigates-claim-hacker-has-put-data-on-11-million-people-up-for-sale",
+      "title": "Unreal Engine 5.9 released, features new WebGPU support",
+      "url": "https://videocardz.com/newz/unreal-engine-5-9-released-games-can-now-run-directly-in-web-browsers",
       "source": "Hacker News"
     },
     {
-      "title": "libexpat and Sorona.xyz are not on the same team",
-      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+      "title": "US federal and state law, in Lean 4",
+      "url": "https://github.com/lexifina/lean-us-law",
       "source": "Hacker News"
     }
   ]
