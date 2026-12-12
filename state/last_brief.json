@@ -2,28 +2,28 @@
   "date": "2026-12-12",
   "top_stories": [
     {
-      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "title": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
       "source": "Hacker News"
     },
     {
-      "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
-      "url": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
       "source": "Hacker News"
     },
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "title": "Bcachefs is now 100% Rust",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
       "source": "Hacker News"
     },
     {
-      "title": "Unreal Engine 5.9 released, features new WebGPU support",
-      "url": "https://videocardz.com/newz/unreal-engine-5-9-released-games-can-now-run-directly-in-web-browsers",
+      "title": "Economic growth in the United States has been surprisingly steady for 150 years",
+      "url": "https://ourworldindata.org/data-insights/economic-growth-in-the-united-states-has-been-surprisingly-steady-for-150-years",
       "source": "Hacker News"
     },
     {
-      "title": "US federal and state law, in Lean 4",
-      "url": "https://github.com/lexifina/lean-us-law",
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
       "source": "Hacker News"
     }
   ]
