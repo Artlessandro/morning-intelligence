@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "top_stories": [
     {
-      "title": "Where We Live, and Where We Don't",
-      "url": "https://wherewelive.bogachev.fr/",
+      "title": "First Steps on a New Server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
       "source": "Hacker News"
     },
     {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
       "source": "Hacker News"
     },
     {
-      "title": "Bcachefs is now 100% Rust",
-      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "source": "Hacker News"
     },
     {
-      "title": "Economic growth in the United States has been surprisingly steady for 150 years",
-      "url": "https://ourworldindata.org/data-insights/economic-growth-in-the-united-states-has-been-surprisingly-steady-for-150-years",
+      "title": "Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
       "source": "Hacker News"
     },
     {
-      "title": "Southern Ocean nears ominous shell-dissolving threshold",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+      "url": "https://hackios.appaiproxy.com/",
       "source": "Hacker News"
     }
   ]
