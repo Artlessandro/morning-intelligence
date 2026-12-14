@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "top_stories": [
     {
-      "title": "First Steps on a New Server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "title": "What I found inside Vectorworks, Archicad and AutoCAD files",
+      "url": "https://github.com/rodeobuild/rodeo",
       "source": "Hacker News"
     },
     {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
       "source": "Hacker News"
     },
     {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "title": "Why birth rates are falling",
+      "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
       "source": "Hacker News"
     },
     {
-      "title": "Has anyone written a complex software system with Claude?",
-      "url": "https://news.ycombinator.com/item?id=50876719",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
       "source": "Hacker News"
     },
     {
-      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
-      "url": "https://hackios.appaiproxy.com/",
+      "title": "Cube-Root Attacks",
+      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
       "source": "Hacker News"
     }
   ]
