@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "top_stories": [
     {
-      "title": "What I found inside Vectorworks, Archicad and AutoCAD files",
-      "url": "https://github.com/rodeobuild/rodeo",
+      "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
+      "url": "https://pqc.step.toys/",
       "source": "Hacker News"
     },
     {
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "url": "https://agentjam.com",
+      "title": "'Super Intelligence' Is in G20 Statement 'Out of Respect' for US",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
       "source": "Hacker News"
     },
     {
-      "title": "Why birth rates are falling",
-      "url": "https://www.publicnotice.co/p/birth-rates-trump-katie-miller",
+      "title": "Pwned Rewind",
+      "url": "https://rewind.haveibeenpwned.com/",
       "source": "Hacker News"
     },
     {
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "title": "Xkcd: Python",
+      "url": "https://xkcd.com/353/",
       "source": "Hacker News"
     },
     {
-      "title": "Cube-Root Attacks",
-      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "title": "We've been disagreeing about what red means in control rooms since 1904",
+      "url": "https://docs.synnaxlabs.com/blog/history-of-the-hmi",
       "source": "Hacker News"
     }
   ]
