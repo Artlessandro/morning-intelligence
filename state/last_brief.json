@@ -2,28 +2,28 @@
   "date": "2026-12-16",
   "top_stories": [
     {
-      "title": "A Public Acme CA That Signs with ML-DSA – Smallstep",
-      "url": "https://pqc.step.toys/",
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
       "source": "Hacker News"
     },
     {
-      "title": "'Super Intelligence' Is in G20 Statement 'Out of Respect' for US",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
       "source": "Hacker News"
     },
     {
-      "title": "Pwned Rewind",
-      "url": "https://rewind.haveibeenpwned.com/",
+      "title": "Howard Lutnick hints at Anthropic behind Jensen Huang media attack",
+      "url": "https://twitter.com/howardlutnick/status/2133042053911130466",
       "source": "Hacker News"
     },
     {
-      "title": "Xkcd: Python",
-      "url": "https://xkcd.com/353/",
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
       "source": "Hacker News"
     },
     {
-      "title": "We've been disagreeing about what red means in control rooms since 1904",
-      "url": "https://docs.synnaxlabs.com/blog/history-of-the-hmi",
+      "title": "GPT-6.3 Astra vs. Claude Opus 5.5 for code review: 2x the bugs, 5.9x the cost",
+      "url": "https://kodus.io/en/gpt-astra-vs-claude/",
       "source": "Hacker News"
     }
   ]
