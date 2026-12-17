@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "top_stories": [
     {
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
       "source": "Hacker News"
     },
     {
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+      "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
       "source": "Hacker News"
     },
     {
-      "title": "Howard Lutnick hints at Anthropic behind Jensen Huang media attack",
-      "url": "https://twitter.com/howardlutnick/status/2133042053911130466",
+      "title": "The Truth Is Paywalled but the Lies Are Free (2020)",
+      "url": "https://www.currentaffairs.org/news/2020/08/the-truth-is-paywalled-but-the-lies-are-free",
       "source": "Hacker News"
     },
     {
-      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-      "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "title": "Oscar Mayer Wienermobile Spokesperson Job Listing",
+      "url": "https://jobs.kraftheinz.com/careers/job/1970324837573906?domain=kraftheinz.com",
       "source": "Hacker News"
     },
     {
-      "title": "GPT-6.3 Astra vs. Claude Opus 5.5 for code review: 2x the bugs, 5.9x the cost",
-      "url": "https://kodus.io/en/gpt-astra-vs-claude/",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
       "source": "Hacker News"
     }
   ]
