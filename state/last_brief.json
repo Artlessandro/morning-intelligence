@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "top_stories": [
     {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
       "source": "Hacker News"
     },
     {
-      "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
-      "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
       "source": "Hacker News"
     },
     {
-      "title": "The Truth Is Paywalled but the Lies Are Free (2020)",
-      "url": "https://www.currentaffairs.org/news/2020/08/the-truth-is-paywalled-but-the-lies-are-free",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News"
     },
     {
-      "title": "Oscar Mayer Wienermobile Spokesperson Job Listing",
-      "url": "https://jobs.kraftheinz.com/careers/job/1970324837573906?domain=kraftheinz.com",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
       "source": "Hacker News"
     },
     {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "title": "The Hacker News Field Sabotage Manual",
+      "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
       "source": "Hacker News"
     }
   ]
