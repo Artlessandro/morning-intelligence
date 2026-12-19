@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "top_stories": [
     {
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
       "source": "Hacker News"
     },
     {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
       "source": "Hacker News"
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
       "source": "Hacker News"
     },
     {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
       "source": "Hacker News"
     },
     {
-      "title": "The Hacker News Field Sabotage Manual",
-      "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
       "source": "Hacker News"
     }
   ]
