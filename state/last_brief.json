@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "top_stories": [
     {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "source": "Hacker News"
     },
     {
-      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
-      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "title": "Claude Sabotaged Latest Strata Release",
+      "url": "https://twitter.com/coldniko/status/2134318279757865235",
       "source": "Hacker News"
     },
     {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "title": "What If Friday Night Was Anthropic's Move 37?",
+      "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
       "source": "Hacker News"
     },
     {
-      "title": "The internet didn't get worse, you just got old",
-      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "title": "Mistral is neither serious nor viable",
+      "url": "https://blog.kronis.dev/blog/2026-12-20-mistral-is-neither-serious-nor-viable/",
       "source": "Hacker News"
     },
     {
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "title": "Git prepares for its 3.0 release",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
       "source": "Hacker News"
     }
   ]
