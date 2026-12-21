@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "top_stories": [
     {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "url": "https://mitncpulse.dev/",
       "source": "Hacker News"
     },
     {
-      "title": "Claude Sabotaged Latest Strata Release",
-      "url": "https://twitter.com/coldniko/status/2134318279757865235",
+      "title": "I believe Anna's Archive did a planned exit",
+      "url": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
       "source": "Hacker News"
     },
     {
-      "title": "What If Friday Night Was Anthropic's Move 37?",
-      "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+      "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+      "url": "https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/",
       "source": "Hacker News"
     },
     {
-      "title": "Mistral is neither serious nor viable",
-      "url": "https://blog.kronis.dev/blog/2026-12-20-mistral-is-neither-serious-nor-viable/",
+      "title": "Human Knowledge and Misuse Risk",
+      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk/",
       "source": "Hacker News"
     },
     {
-      "title": "Git prepares for its 3.0 release",
-      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "title": "Sage-A1.5-27B: open 27B scores 93.2 on GAIA, above GPT-5.6-sol's 88.3",
+      "url": "https://huggingface.co/InternScience/Sage-A1.5-27B",
       "source": "Hacker News"
     }
   ]
