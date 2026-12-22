@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "top_stories": [
     {
-      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
-      "url": "https://mitncpulse.dev/",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News"
     },
     {
-      "title": "I believe Anna's Archive did a planned exit",
-      "url": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "Hacker News"
     },
     {
-      "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
-      "url": "https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
       "source": "Hacker News"
     },
     {
-      "title": "Human Knowledge and Misuse Risk",
-      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk/",
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
       "source": "Hacker News"
     },
     {
-      "title": "Sage-A1.5-27B: open 27B scores 93.2 on GAIA, above GPT-5.6-sol's 88.3",
-      "url": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "title": "UK under-16 social media ban: Ofcom has held just two meetings with VPN provider",
+      "url": "https://www.techradar.com/vpn/vpn-privacy-security/uk-under-16-social-media-ban-ofcom-has-held-just-two-meetings-with-vpn-providers",
       "source": "Hacker News"
     }
   ]
