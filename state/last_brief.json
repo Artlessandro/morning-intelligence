@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "top_stories": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "source": "Hacker News"
     },
     {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
+      "title": "Update: Google took down the blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "source": "Hacker News"
     },
     {
-      "title": "ASML Statement on Match Act",
-      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "title": "Woolworths Executives Paid $1.4M in Cost-Cutting Bonuses Ahead of Cyber Attacks",
+      "url": "https://www.trackchangeson.com/p/woolworths-executives-paid-14m-in",
       "source": "Hacker News"
     },
     {
-      "title": "UK under-16 social media ban: Ofcom has held just two meetings with VPN provider",
-      "url": "https://www.techradar.com/vpn/vpn-privacy-security/uk-under-16-social-media-ban-ofcom-has-held-just-two-meetings-with-vpn-providers",
+      "title": "Happy Birthday, London Underground",
+      "url": "https://plus.maths.org/happy-birthday-london-underground",
       "source": "Hacker News"
     }
   ]
