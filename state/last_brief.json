@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "top_stories": [
     {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "source": "Hacker News"
     },
     {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
+      "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
       "source": "Hacker News"
     },
     {
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "title": "How Online Scams Grew into the Most Profitable Crime",
+      "url": "https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0",
       "source": "Hacker News"
     },
     {
-      "title": "Woolworths Executives Paid $1.4M in Cost-Cutting Bonuses Ahead of Cyber Attacks",
-      "url": "https://www.trackchangeson.com/p/woolworths-executives-paid-14m-in",
+      "title": "Watchdog asked to probe the integrity of U.S. statistics under Trump",
+      "url": "https://text.npr.org/nx-s1-6089069",
       "source": "Hacker News"
     },
     {
-      "title": "Happy Birthday, London Underground",
-      "url": "https://plus.maths.org/happy-birthday-london-underground",
+      "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
+      "url": "https://twitter.com/sama/status/2135841878721589325",
       "source": "Hacker News"
     }
   ]
