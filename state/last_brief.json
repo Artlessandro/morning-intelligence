@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "top_stories": [
     {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
       "source": "Hacker News"
     },
     {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "title": "You Are Not Google",
+      "url": "https://thiesen.dev/posts/you-are-not-google/",
       "source": "Hacker News"
     },
     {
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
+      "title": "Are You a Verified Human?",
+      "url": "https://www.fsf.org/blogs/community/2026-verified-human",
       "source": "Hacker News"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
       "source": "Hacker News"
     },
     {
-      "title": "Omarchy on Your Phone",
-      "url": "https://omamobile.org/",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
       "source": "Hacker News"
     }
   ]
