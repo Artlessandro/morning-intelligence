@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "top_stories": [
     {
-      "title": "Goodbye, Indie Hacking",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "title": "OSAI Defense",
+      "url": "https://osaidefense.org/",
       "source": "Hacker News"
     },
     {
-      "title": "You Are Not Google",
-      "url": "https://thiesen.dev/posts/you-are-not-google/",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "source": "Hacker News"
     },
     {
-      "title": "Are You a Verified Human?",
-      "url": "https://www.fsf.org/blogs/community/2026-verified-human",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
       "source": "Hacker News"
     },
     {
-      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
       "source": "Hacker News"
     },
     {
-      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
       "source": "Hacker News"
     }
   ]
