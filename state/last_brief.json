@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "top_stories": [
     {
-      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-      "url": "https://news.ycombinator.com/item?id=51100230",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "Hacker News"
     },
     {
-      "title": "Building a joyful and extensive font-testing machine",
-      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Open Marketing Agency – Autonomous SEO, Social, UGC, Launches on Hermes",
-      "url": "https://github.com/useoma/openmarketing.agency",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
       "source": "Hacker News"
     },
     {
-      "title": "LinkedIn is increasingly being used as a dating site",
-      "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+      "title": "Blitz-1",
+      "url": "https://x.com/nipuxx/status/2138103526446231882",
       "source": "Hacker News"
     },
     {
-      "title": "Addy Osmani on X: \"I want to say that we're sorry.\"",
-      "url": "https://twitter.com/addyosmani/status/2137782466043654191",
+      "title": "Chinese GPU maker Moore Threads teases Lushan card with 50X more ray tracing",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
       "source": "Hacker News"
     }
   ]
