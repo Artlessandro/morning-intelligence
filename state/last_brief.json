@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "top_stories": [
     {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News"
     },
     {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+      "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
       "source": "Hacker News"
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
+      "title": "A Peek into Tech's Misanthropy",
+      "url": "https://battellemedia.com/archives/2026/12/a-peek-into-techs-misanthropy",
       "source": "Hacker News"
     },
     {
-      "title": "Blitz-1",
-      "url": "https://x.com/nipuxx/status/2138103526446231882",
+      "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+      "url": "https://asturksever.github.io/Geoscope/",
       "source": "Hacker News"
     },
     {
-      "title": "Chinese GPU maker Moore Threads teases Lushan card with 50X more ray tracing",
-      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+      "title": "The Bomb-Maker next door",
+      "url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
       "source": "Hacker News"
     }
   ]
