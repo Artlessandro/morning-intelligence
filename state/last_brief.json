@@ -1,29 +1,29 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "top_stories": [
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
+      "title": "Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law",
+      "url": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd",
       "source": "Hacker News"
     },
     {
-      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "title": "U.S. schools with phone bans report better student mood, more socializing",
+      "url": "https://www.psypost.org/principals-at-u-s-schools-with-all-day-phone-bans-report-better-student-mood-more-socializing-and-less-cyberbullying/",
       "source": "Hacker News"
     },
     {
-      "title": "ProjectDiscovery GitHub Repositories and Actions Compromised",
-      "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+      "title": "Next Year Could Be Hotter Than It's Been in 120k Years",
+      "url": "https://www.theatlantic.com/science/2026/12/el-nino-2027-heat/689931/",
       "source": "Hacker News"
     },
     {
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "title": "A universal script that is capable of writing any language",
+      "url": "https://pangusho.github.io/uniscript/documentation.html",
       "source": "Hacker News"
     },
     {
-      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-      "url": "https://news.ycombinator.com/item?id=51143616",
+      "title": "FreeFlight Web – A 3D Terrain Renderer of the Austrian Alps",
+      "url": "https://free-flight.jakobmaier.at/",
       "source": "Hacker News"
     }
   ]
